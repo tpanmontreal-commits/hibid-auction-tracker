@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-29 14:35:50",
+    "last_updated": "2026-12-29 23:07:14",
     "seller": "Chill Mart",
     "category": "Furniture & Home Goods",
     "target_url": "https://hibid.com/catalog/790832/furniture--home-goods-and-reseller-finds---ssn258",
     "items": [],
-    "total_items": 0,
-    "success": true
+    "success": false,
+    "error": "HTTP 403"
 }
